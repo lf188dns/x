@@ -227,27 +227,28 @@
    "key": "nmvod",
    "name": "🍋柠檬APP@k69·v10",
    "type": 3,
-   "api": "csp_Nmvod",
+   "api": "csp_DanmuWrapper",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
    "filterable": 0,
    "playerType": 2,
    "timeout": 8,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/x/main/k.txt?v=202612190431"
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/x/main/k.txt?v=202612190431",
+   "ext": "{\"api\":\"Nmvod\"}"
   },
   {
    "key": "hudie",
    "name": "🦋蝴蝶APP@k69·v10",
    "type": 3,
-   "api": "csp_Xdai",
+   "api": "csp_DanmuWrapper",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
    "filterable": 0,
    "playerType": 2,
    "timeout": 8,
-   "ext": "7lj763gg0939791h1l239kj0g853i291lik7jk45j8i66j6l46590lkli918523h02826lh29i74948i3116h18kkgii17kki579606ik1h6kjlh2k8l36ll62h11k10g8",
+   "ext": "{\"api\":\"Xdai\"}",
    "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/x/main/k.txt?v=202612190431"
   }
  ]

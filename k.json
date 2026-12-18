@@ -174,7 +174,7 @@
  "sites": [
   {
    "key": "热播",
-   "name": "📺热播|多线·v15",
+   "name": "📺热播|多线·v16",
    "type": 3,
    "api": "csp_TianV3",
    "ext": {
@@ -188,7 +188,7 @@
   },
   {
    "key": "agg120",
-   "name": "📺聚合M3U8·v15",
+   "name": "📺聚合M3U8·v16",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -200,7 +200,7 @@
   },
   {
    "key": "ikanbot125",
-   "name": "🦉观影多线·v15",
+   "name": "🦉观影多线·v16",
    "type": 3,
    "api": "csp_DanmuWrapper",
    "searchable": 1,
@@ -212,7 +212,7 @@
   },
   {
    "key": "zjm126",
-   "name": "🎬自建多线·v15",
+   "name": "🎬自建多线·v16",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -225,7 +225,7 @@
   },
   {
    "key": "nmvod",
-   "name": "🍋柠檬APP·v15",
+   "name": "🍋柠檬APP·v16",
    "type": 3,
    "api": "csp_Nmvod",
    "searchable": 1,
@@ -238,7 +238,7 @@
   },
   {
    "key": "hudie",
-   "name": "🦋蝴蝶APP·v15",
+   "name": "🦋蝴蝶APP·v16",
    "type": 3,
    "api": "csp_Xdai",
    "searchable": 1,

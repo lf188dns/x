@@ -227,14 +227,14 @@
    "key": "nmvod",
    "name": "🍋柠檬APP@k69·v10",
    "type": 3,
-   "api": "csp_K69Nmvod",
+   "api": "csp_DanmuWrapper",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
    "filterable": 0,
    "playerType": 2,
    "timeout": 8,
-   "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1",
+   "ext": "{\"api\":\"K69Nmvod\"}",
    "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612181512"
   },
   {

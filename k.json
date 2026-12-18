@@ -174,7 +174,7 @@
  "sites": [
   {
    "key": "热播",
-   "name": "📺热播|多线·v18",
+   "name": "📺热播|多线·v19",
    "type": 3,
    "api": "csp_K69DmWrap",
    "ext": "{\"api\":\"TianV3\"}",
@@ -186,7 +186,7 @@
   },
   {
    "key": "agg120",
-   "name": "📺聚合M3U8·v18",
+   "name": "📺聚合M3U8·v19",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -198,19 +198,19 @@
   },
   {
    "key": "ikanbot125",
-   "name": "🦉观影多线·v18",
+   "name": "🦉观影多线·v19",
    "type": 3,
-   "api": "csp_DanmuWrapper",
+   "api": "csp_K69DmWrap",
    "searchable": 1,
    "quickSearch": 1,
    "timeout": 15,
    "changeable": 1,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t241.txt?v=202612190506",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612190528",
    "ext": "{\"api\":\"TianV3\"}"
   },
   {
    "key": "zjm126",
-   "name": "🎬自建多线·v18",
+   "name": "🎬自建多线·v19",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -223,7 +223,7 @@
   },
   {
    "key": "nmvod",
-   "name": "🍋柠檬APP·v18",
+   "name": "🍋柠檬APP·v19",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -237,7 +237,7 @@
   },
   {
    "key": "hudie",
-   "name": "🦋蝴蝶APP·v18",
+   "name": "🦋蝴蝶APP·v19",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,

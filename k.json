@@ -174,7 +174,7 @@
  "sites": [
   {
    "key": "热播",
-   "name": "📺热播|多线@k69",
+   "name": "📺热播|多线@k69·v9",
    "type": 3,
    "api": "csp_TianV3",
    "ext": {
@@ -188,7 +188,7 @@
   },
   {
    "key": "agg120",
-   "name": "📺聚合M3U8|T120@k69",
+   "name": "📺聚合M3U8|T120@k69·v9",
    "type": 3,
    "api": "csp_K69CmsMulti",
    "searchable": 1,
@@ -200,7 +200,7 @@
   },
   {
    "key": "ikanbot125",
-   "name": "🦉观影多线|T125@k69",
+   "name": "🦉观影多线|T125@k69·v9",
    "type": 3,
    "api": "csp_DanmuWrapper",
    "ext": "{\"api\":\"K69IkanDedup\"}",
@@ -212,7 +212,7 @@
   },
   {
    "key": "zjm126",
-   "name": "🎬自建多线|T126@k69",
+   "name": "🎬自建多线|T126@k69·v9",
    "type": 3,
    "api": "csp_K69CmsMulti",
    "searchable": 1,
@@ -225,7 +225,7 @@
   },
   {
    "key": "nmvod",
-   "name": "🍋柠檬APP@k69",
+   "name": "🍋柠檬APP@k69·v9",
    "type": 3,
    "api": "csp_K69Nmvod",
    "searchable": 1,
@@ -239,7 +239,7 @@
   },
   {
    "key": "hudie",
-   "name": "🦋蝴蝶APP@k69",
+   "name": "🦋蝴蝶APP@k69·v9",
    "type": 3,
    "api": "csp_K69Xdai",
    "searchable": 1,

@@ -202,12 +202,13 @@
    "key": "ikanbot125",
    "name": "🦉观影多线|T125@k69·v10",
    "type": 3,
-   "api": "csp_Ikanbot",
+   "api": "csp_DanmuWrapper",
    "searchable": 1,
    "quickSearch": 1,
    "timeout": 15,
    "changeable": 1,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t241.txt?v=202612190431"
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t241.txt?v=202612190431",
+   "ext": "{\"api\":\"Ikanbot\"}"
   },
   {
    "key": "zjm126",

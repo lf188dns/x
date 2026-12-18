@@ -174,7 +174,7 @@
  "sites": [
   {
    "key": "热播",
-   "name": "📺热播|多线·v13",
+   "name": "📺热播|多线·v14",
    "type": 3,
    "api": "csp_TianV3",
    "ext": {
@@ -188,7 +188,7 @@
   },
   {
    "key": "agg120",
-   "name": "📺聚合M3U8·v13",
+   "name": "📺聚合M3U8·v14",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -200,7 +200,7 @@
   },
   {
    "key": "ikanbot125",
-   "name": "🦉观影多线·v13",
+   "name": "🦉观影多线·v14",
    "type": 3,
    "api": "csp_DanmuWrapper",
    "searchable": 1,
@@ -212,7 +212,7 @@
   },
   {
    "key": "zjm126",
-   "name": "🎬自建多线·v13",
+   "name": "🎬自建多线·v14",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -225,31 +225,29 @@
   },
   {
    "key": "nmvod",
-   "name": "🍋柠檬APP·v13",
+   "name": "🍋柠檬APP·v14",
    "type": 3,
-   "api": "csp_DanmuWrapper",
+   "api": "csp_Nmvod",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
    "filterable": 0,
    "playerType": 2,
    "timeout": 8,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612190513",
-   "ext": "{\"api\":\"Nmvod\"}"
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612190517"
   },
   {
    "key": "hudie",
-   "name": "🦋蝴蝶APP·v13",
+   "name": "🦋蝴蝶APP·v14",
    "type": 3,
-   "api": "csp_DanmuWrapper",
+   "api": "csp_Xdai",
    "searchable": 1,
    "quickSearch": 1,
    "changeable": 1,
    "filterable": 0,
    "playerType": 2,
    "timeout": 8,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612190513",
-   "ext": "{\"api\":\"Xdai\"}"
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612190517"
   }
  ]
 }

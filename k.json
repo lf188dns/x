@@ -174,19 +174,19 @@
  "sites": [
   {
    "key": "热播",
-   "name": "📺热播|多线·v32",
+   "name": "📺热播|多线·v33",
    "type": 3,
    "api": "csp_TianV3",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
    "timeout": 8,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191337",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191343",
    "ext": "{\"url\": \"http://v.rbotv.cn\"}"
   },
   {
    "key": "agg120",
-   "name": "📺聚合M3U8·v32",
+   "name": "📺聚合M3U8·v33",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -194,23 +194,23 @@
    "filterable": 0,
    "ext": "ALLS|https://api.zuidapi.com/api.php/provide/vod|https://www.hongniuzy2.com/api.php/provide/vod|https://www.huyaapi.com/api.php/provide/vod|https://huyazy.net/api.php/provide/vod|https://hhzyapi.com/api.php/provide/vod|https://haohuazy.com/api.php/provide/vod|https://subocj.com/api.php/provide/vod|https://jyzyapi.com/provide/vod|https://caiji.moduapi.cc/api.php/provide/vod|https://api.apibdzy.com/api.php/provide/vod|https://tyyszyapi.com/api.php/provide/vod|https://tyyszy.com/api.php/provide/vod|https://360zyzz.com/api.php/provide/vod|https://api.ukuapi88.com/api.php/provide/vod|https://api.guangsuapi.com/api.php/provide/vod|https://api.niuniuzy.me/api.php/provide/vod|https://api.wujinapi.com/api.php/provide/vod|https://api.wujinapi.me/api.php/provide/vod|https://thzy1.me/api.php/provide/vod|https://fqzy.me/api.php/provide/vod|https://www.mdzyapi.com/api.php/provide/vod|https://cj.yayazy.net/api.php/provide/vod|https://lovedan.net/api.php/provide/vod|http://zuidazy.me/api.php/provide/vod|https://lzzyapi.com/api.php/provide/vod|https://sdzyapi.com/api.php/provide/vod|https://jisuzy.com/api.php/provide/vod|https://ffzy.tv/api.php/provide/vod|https://yhzy.cc/api.php/provide/vod|https://okzy.cc/api.php/provide/vod",
    "timeout": 40,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191337"
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191343"
   },
   {
    "key": "ikanbot125",
-   "name": "🦉观影多线·v32",
+   "name": "🦉观影多线·v33",
    "type": 3,
    "api": "csp_DanmuWrapper",
    "searchable": 1,
    "quickSearch": 1,
    "timeout": 15,
    "changeable": 1,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191337",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191343",
    "ext": "{\"api\": \"Ikanbot\", \"ext\": \"\"}"
   },
   {
    "key": "zjm126",
-   "name": "🎬自建多线·v32",
+   "name": "🎬自建多线·v33",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -219,11 +219,11 @@
    "ext": "POOL|IDX3|https://www.huyaapi.com/api.php/provide/vod|https://jyzyapi.com/provide/vod|https://haohuazy.com/api.php/provide/vod|https://tyyszy.com/api.php/provide/vod|https://api.ukuapi88.com/api.php/provide/vod|https://360zyzz.com/api.php/provide/vod|https://api.wujinapi.me/api.php/provide/vod|https://thzy1.me/api.php/provide/vod|https://fqzy.me/api.php/provide/vod|https://api.guangsuapi.com/api.php/provide/vod/from/gsm3u8|https://www.hongniuzy2.com/api.php/provide/vod/from/hnm3u8|https://hhzyapi.com/api.php/provide/vod/from/hhm3u8|https://bfzy2.tv/api.php/provide/vod/from/bfzym3u8|https://api.apibdzy.com/api.php/provide/vod|https://lovedan.net/api.php/provide/vod|https://api.zuidapi.com/api.php/provide/vod|https://cj.yayazy.net/api.php/provide/vod|https://tyyszyapi.com/api.php/provide/vod|https://api.niuniuzy.me/api.php/provide/vod|https://caiji.moduapi.cc/api.php/provide/vod|https://subocj.com/api.php/provide/vod",
    "timeout": 20,
    "changeable": 1,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191337"
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191343"
   },
   {
    "key": "nmvod",
-   "name": "🍋柠檬APP·v32",
+   "name": "🍋柠檬APP·v33",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -232,12 +232,12 @@
    "filterable": 0,
    "playerType": 2,
    "timeout": 8,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191337",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191343",
    "ext": "ALLS|https://api.guangsuapi.com/api.php/provide/vod|https://jyzyapi.com/provide/vod|https://www.mdzyapi.com/api.php/provide/vod|https://okzy.cc/api.php/provide/vod"
   },
   {
    "key": "hudie",
-   "name": "🦋蝴蝶APP·v32",
+   "name": "🦋蝴蝶APP·v33",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -246,7 +246,7 @@
    "filterable": 0,
    "playerType": 2,
    "timeout": 8,
-   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191337",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191343",
    "ext": "ALLS|https://lovedan.net/api.php/provide/vod|https://api.wujinapi.me/api.php/provide/vod|https://cj.yayazy.net/api.php/provide/vod|https://api.guangsuapi.com/api.php/provide/vod"
   }
  ]

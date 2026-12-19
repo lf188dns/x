@@ -174,7 +174,7 @@
  "sites": [
   {
    "key": "热播",
-   "name": "📺热播|多线·v30",
+   "name": "📺热播|多线·v31",
    "type": 3,
    "api": "csp_TianV3",
    "searchable": 1,
@@ -186,7 +186,7 @@
   },
   {
    "key": "agg120",
-   "name": "📺聚合M3U8·v30",
+   "name": "📺聚合M3U8·v31",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -198,7 +198,7 @@
   },
   {
    "key": "ikanbot125",
-   "name": "🦉观影多线·v30",
+   "name": "🦉观影多线·v31",
    "type": 3,
    "api": "csp_DanmuWrapper",
    "searchable": 1,
@@ -206,11 +206,11 @@
    "timeout": 15,
    "changeable": 1,
    "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/a/main/t230.txt?v=202612191307",
-   "ext": "{\"api\": \"TianV3\", \"ext\": \"{\\\"url\\\": \\\"http://v.rbotv.cn\\\"}\"}"
+   "ext": "{\"api\": \"Ikanbot\", \"ext\": \"\"}"
   },
   {
    "key": "zjm126",
-   "name": "🎬自建多线·v30",
+   "name": "🎬自建多线·v31",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -223,7 +223,7 @@
   },
   {
    "key": "nmvod",
-   "name": "🍋柠檬APP·v30",
+   "name": "🍋柠檬APP·v31",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,
@@ -237,7 +237,7 @@
   },
   {
    "key": "hudie",
-   "name": "🦋蝴蝶APP·v30",
+   "name": "🦋蝴蝶APP·v31",
    "type": 3,
    "api": "csp_CmsMulti",
    "searchable": 1,

@@ -100,5 +100,29 @@ def main():
                                 headers={**h, 'Content-Type': 'application/json'}, method='PUT')
     print('[migu] 提交', json.loads(urllib.request.urlopen(rq, timeout=90).read())['commit']['sha'][:10])
 
+def report(msg):
+    """把运行状态写回仓库，便于无日志权限时排查"""
+    try:
+        h = {'Authorization': 'token ' + TOKEN}
+        path = 'live/_status.txt'
+        try:
+            d = json.loads(urllib.request.urlopen(urllib.request.Request(REPO + '/contents/' + path, headers=h), timeout=60).read())
+            sha = d['sha']
+        except Exception:
+            sha = None
+        payload = {'message': 'migu: 运行状态', 'content': base64.b64encode(msg.encode()).decode(), 'branch': 'main'}
+        if sha: payload['sha'] = sha
+        rq = urllib.request.Request(REPO + '/contents/' + path, data=json.dumps(payload).encode(),
+                                    headers={**h, 'Content-Type': 'application/json'}, method='PUT')
+        urllib.request.urlopen(rq, timeout=90)
+        print('[migu] 状态已写回')
+    except Exception as e:
+        print('[migu] 状态写回失败', e)
+
 if __name__ == '__main__':
-    main()
+    import traceback
+    try:
+        main()
+    except Exception as e:
+        report('FAIL %s\n\n%s' % (e, traceback.format_exc()[-1800:]))
+        raise

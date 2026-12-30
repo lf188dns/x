@@ -55,7 +55,8 @@ def alive(u):
 
 def main():
     root = json.loads(fetch(ROOT))
-    cates = [(c['name'], c['vomsID']) for c in root['body']['liveList']]
+    want = set((os.environ.get('MIGU_GROUPS') or '央视,卫视,少儿').split(','))
+    cates = [(c['name'], c['vomsID']) for c in root['body']['liveList'] if c['name'] in want]
     seen, chans = set(), []
     for cname, vid in cates:
         try: d = json.loads(fetch(ROOT.rsplit('/', 1)[0] + '/' + vid))
@@ -76,6 +77,8 @@ def main():
     good = [(c, u) for (c, u), f in zip(res, ok) if f]
     print('[migu] 取到 %d，可用 %d' % (len(res), len(good)))
     if len(good) < 30: print('[migu] 可用太少，保留旧文件'); return
+    order = {'央视': 0, '卫视': 1, '少儿': 2}
+    good.sort(key=lambda x: order.get(x[0]['cate'], 9))
     out = [HEAD]
     for c, u in good:
         out.append('#EXTINF:-1 svg-id="%s" svg-name="%s" tvg-logo="%s" group-title="%s",%s'

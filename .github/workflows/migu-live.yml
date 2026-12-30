@@ -9,6 +9,7 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - name: 自抓咪咕直播源
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

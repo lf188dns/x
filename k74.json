@@ -3,7 +3,7 @@
     {
       "name": "咪咕直播",
       "type": 0,
-      "url": "https://raw.githubusercontent.com/lf188dns/x/main/live/migu.txt",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/x/main/live/migu.txt",
       "playerType": 1,
       "ua": "okhttp/3.12.1",
       "epg": ""

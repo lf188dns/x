@@ -68,7 +68,8 @@ def main():
             chans.append({'name': nm, 'pid': pid, 'cate': cname,
                           'logo': (ch.get('pics') or {}).get('highResolutionH') or ''})
     print('[migu] 频道 %d' % len(chans))
-    if len(chans) < 30: print('[migu] 列表异常，保留旧文件'); return
+    if len(chans) < 30:
+        print('[migu] 列表异常，保留旧文件'); report('SKIP 频道列表异常: %d 条' % len(chans)); return
     with cf.ThreadPoolExecutor(max_workers=10) as ex:
         urls = list(ex.map(playurl, chans))
     res = [(c, u) for c, u in zip(chans, urls) if u]
@@ -76,7 +77,9 @@ def main():
         ok = list(ex.map(lambda x: alive(x[1]), res))
     good = [(c, u) for (c, u), f in zip(res, ok) if f]
     print('[migu] 取到 %d，可用 %d' % (len(res), len(good)))
-    if len(good) < 30: print('[migu] 可用太少，保留旧文件'); return
+    if len(good) < 30:
+        msg = 'SKIP 可用太少: 取到 %d / 可用 %d / 频道 %d' % (len(res), len(good), len(chans))
+        print('[migu] ' + msg); report(msg); return
     order = {'央视': 0, '卫视': 1, '少儿': 2}
     good.sort(key=lambda x: order.get(x[0]['cate'], 9))
     out = [HEAD]
@@ -92,13 +95,15 @@ def main():
         old = base64.b64decode(d['content']).decode('utf-8', 'ignore'); sha = d['sha']
     except Exception:
         old, sha = '', None
-    if old.strip() == body.strip(): print('[migu] 无变化，跳过'); return
+    if old.strip() == body.strip():
+        print('[migu] 无变化，跳过'); report('OK 无变化，%d 频道' % len(good)); return
     payload = {'message': 'migu: 自抓直播源 %d 频道' % len(good),
                'content': base64.b64encode(body.encode()).decode(), 'branch': 'main'}
     if sha: payload['sha'] = sha
     rq = urllib.request.Request(REPO + '/contents/' + OUT, data=json.dumps(payload).encode(),
                                 headers={**h, 'Content-Type': 'application/json'}, method='PUT')
-    print('[migu] 提交', json.loads(urllib.request.urlopen(rq, timeout=90).read())['commit']['sha'][:10])
+    sha2 = json.loads(urllib.request.urlopen(rq, timeout=90).read())['commit']['sha'][:10]
+    print('[migu] 提交', sha2); report('OK 已更新 %d 频道，commit %s' % (len(good), sha2))
 
 def report(msg):
     """把运行状态写回仓库，便于无日志权限时排查"""

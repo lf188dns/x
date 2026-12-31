@@ -1,0 +1,17 @@
+{
+ "sites": [
+  {
+   "key": "dytt81",
+   "name": "电影天堂·v81",
+   "type": 3,
+   "api": "csp_Dytt",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 0,
+   "timeout": 20,
+   "ext": "{\"topic\": \"dytv-q-8f3a2c\"}",
+   "jar": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/x/main/jar/dytv81.txt;md5;b71c1b607d767ed57a5f87fd7c4fcbe9"
+  }
+ ],
+ "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/lf188dns/x/main/jar/dytv81.txt;md5;b71c1b607d767ed57a5f87fd7c4fcbe9"
+}

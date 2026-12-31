@@ -1,1 +1,1 @@
-OK 已更新 51 台 / 152 条地址（token 50），抽样可播：线路1 5/6，节点线路(源2/源3) 5/10，commit 7892f724df 错误: http:URLError x19, body:403/节目播出调整，换个内容看看吧！ x2
+SKIP 词表台缺失 51 个（CCTV1综合、CCTV2财经、CCTV3综艺、CCTV4中文国际、CCTV5体育），不覆盖 错误: http:URLError x14, body:403/节目播出调整，换个内容看看吧！ x1

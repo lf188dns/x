@@ -26,6 +26,6 @@ echo "=== 咪咕定时任务启动 $(date) ===" >> migu.log
 while true; do
     "$PY" migu_termux.py
     rc=$?
-    echo "[循环] 本次退出码 $rc，等待 2 小时 $(date)" >> migu.log
-    sleep 7200
+    echo "[循环] 本次退出码 $rc，等待 1 小时 $(date)" >> migu.log
+    sleep 3600
 done

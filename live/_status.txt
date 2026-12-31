@@ -1,1 +1,1 @@
-OK 已更新 50 频道(取到 51 / 抽检 3)，commit 6ac08f5b71 错误: http:URLError x6, body:403/节目播出调整，换个内容看看吧！ x2
+OK 已更新 50 台 / 150 条地址（取到 50），抽样可播：线路1 6/8，节点线路(源2/源3) 14/16，commit ad2c7d6ddf 错误: http:URLError x2, body:403/节目播出调整，换个内容看看吧！ x1

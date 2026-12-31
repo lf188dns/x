@@ -1,0 +1,257 @@
+{
+"CCTV1综合": {
+"pid": "608807420",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2201/057/821/202204010054_1626677671392_H32_1080.webp"
+},
+"CCTV2财经": {
+"pid": "631780532",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/346/945/202205311432_1626678578843_H32_1080.webp"
+},
+"CCTV3综艺": {
+"pid": "624878271",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/864/202204010055_1626679244629_H32_1080.webp"
+},
+"CCTV4中文国际": {
+"pid": "631780421",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/346/947/202204010054_1626679413842_H32_1080.webp"
+},
+"CCTV5体育": {
+"pid": "641886683",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/516/171/202204010048_1626679603804_H32_1080.webp"
+},
+"CCTV5+体育赛事": {
+"pid": "641886773",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/516/288/202204010048_1626679712843_H32_1080.webp"
+},
+"CCTV6电影": {
+"pid": "624878396",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/872/202204010054_1626679914432_H32_1080.webp"
+},
+"CCTV7国防军事": {
+"pid": "673168121",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/622/202204010054_1626680119210_H32_1080.webp"
+},
+"CCTV8电视剧": {
+"pid": "624878356",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/868/202204010049_1626677150014_H32_1080.webp"
+},
+"CCTV9纪录": {
+"pid": "673168140",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/624/202603081600_1772956792519_H32_1080.webp"
+},
+"CCTV10科教": {
+"pid": "624878405",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/874/202204010054_1626677767922_H32_1080.webp"
+},
+"CCTV11戏曲": {
+"pid": "667987558",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/988/610/202204010054_1626677922732_H32_1080.webp"
+},
+"CCTV12社会与法": {
+"pid": "673168185",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/627/202204010053_1626678108629_H32_1080.webp"
+},
+"CCTV13新闻": {
+"pid": "608807423",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2202/208/864/202204010051_2202208864_H32_1080.webp"
+},
+"CCTV14少儿": {
+"pid": "624878440",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/875/202204010054_1626678147073_H32_1080.webp"
+},
+"CCTV15音乐": {
+"pid": "673168223",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/628/202204010054_1626678245130_H32_1080.webp"
+},
+"CCTV17农业农村": {
+"pid": "673168256",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5501/083/631/202204010052_1626678428060_H32_1080.webp"
+},
+"CCTV4欧洲": {
+"pid": "608807419",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/315/202204010055_1626831010992_H32_1080.webp"
+},
+"CCTV4美洲": {
+"pid": "608807416",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/344/202204010055_1626830746239_H32_1080.webp"
+},
+"CGTN外语纪录": {
+"pid": "609006487",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/356/202502251602_1740470541608_H32_1080.webp"
+},
+"CGTN阿拉伯语": {
+"pid": "609154345",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/303/202502251557_1740470230464_H32_1080.webp"
+},
+"CGTN西班牙语": {
+"pid": "609006450",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/337/202502251600_1740470437874_H32_1080.webp"
+},
+"CGTN法语": {
+"pid": "609006476",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/324/202502251559_1740470371334_H32_1080.webp"
+},
+"CGTN俄语": {
+"pid": "609006446",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/179/332/202502251558_1740470314603_H32_1080.webp"
+},
+"老故事": {
+"pid": "884121956",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/002/202405081702_1715158648861_H32_1080.webp"
+},
+"发现之旅": {
+"pid": "624878970",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/212/893/202405081702_1715158828498_H32_1080.webp"
+},
+"CGTN": {
+"pid": "609017205",
+"cate": "央视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2202/196/407/202204010052_1642124778350_H32_1080.webp"
+},
+"东方卫视": {
+"pid": "651632648",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/185/202508040856_5100043384_H32_1080.webp"
+},
+"江苏卫视": {
+"pid": "623899368",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/199/408/202104022140_5100156802_H32_1080.webp"
+},
+"广东卫视": {
+"pid": "608831231",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2202/428/795/202107191524_2202428795_H32_1080.webp"
+},
+"北京卫视": {
+"pid": "630287636",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/306/202512091630_1765269008692_H32_1080.webp"
+},
+"辽宁卫视": {
+"pid": "630291707",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/198/202509221600_5101043014_H32_1080.webp"
+},
+"江西卫视": {
+"pid": "783847495",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/021/492/202303201551_1658134104486_H32_1080.webp"
+},
+"河南卫视": {
+"pid": "790187291",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/021/585/202304031400_1679994692427_H32_1080.webp"
+},
+"陕西卫视": {
+"pid": "738910838",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/020/475/202207191732_1658131370190_H32_1080.webp"
+},
+"大湾区卫视": {
+"pid": "608917627",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2200/322/852/202304081513_1677570739176_H32_1080.webp"
+},
+"湖北卫视": {
+"pid": "947472496",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/163/202501231715_1658138615859_H32_1080.webp"
+},
+"吉林卫视": {
+"pid": "947472500",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/164/202501231715_1658138733016_H32_1080.webp"
+},
+"青海卫视": {
+"pid": "947472506",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/166/202501231715_1658138545016_H32_1080.webp"
+},
+"海南卫视": {
+"pid": "947472502",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5910/022/165/202501231715_1658138869802_H32_1080.webp"
+},
+"中国农林卫视": {
+"pid": "956904896",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/186/202508051621_1754370274934_H32_1080.webp"
+},
+"兵团卫视": {
+"pid": "956923145",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/192/202607201552_1784533969668_H32_1080.webp"
+},
+"宁夏卫视": {
+"pid": "738910535",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/262/202510241641_1658131953051_H32_1080.webp"
+},
+"重庆卫视": {
+"pid": "738910914",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/305/202512021827_1658131240998_H32_1080.webp"
+},
+"三沙卫视": {
+"pid": "961023778",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/307/202512081329_1764320715088_H32_1080.webp"
+},
+"黑龙江卫视": {
+"pid": "738906901",
+"cate": "卫视",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/409/202607031044_1782985894869_H32_1080.webp"
+},
+"嘉佳卡通": {
+"pid": "614952364",
+"cate": "少儿",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/2206/172/388/202304101530_2206172388_H32_1080.webp"
+},
+"优漫卡通频道": {
+"pid": "626064703",
+"cate": "少儿",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/260/553/202104022139_5100186455_H32_1080.webp"
+},
+"经典动画大集合": {
+"pid": "629942219",
+"cate": "少儿",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/315/652/202204010055_5101034205_H32_1080.webp"
+},
+"江苏教育": {
+"pid": "628008321",
+"cate": "少儿",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/image/5500/287/493/202104022139_5101012819_H32_1080.webp"
+},
+"海南广播电视总台少儿频道": {
+"pid": "962067523",
+"cate": "少儿",
+"logo": "http://wapx.cmvideo.cn:8080/publish/poms/v1/image/5910/022/328/202605111614_1778232654695_H32_1080.webp"
+}
+}

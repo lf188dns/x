@@ -1,1 +1,1 @@
-OK 已更新 47 频道(取到 51 / 抽检 3)，commit e12d3c505c 错误: http:URLError x11
+OK 已更新 49 频道(取到 51 / 抽检 3)，commit 43eb3cdea3 错误: http:URLError x3, body:403/节目播出调整，换个内容看看吧！ x2

@@ -1,1 +1,1 @@
-OK 已更新 51 频道(取到 51 / 存活 3)，commit b6acc5d02d 错误: http:URLError x6, body:403/节目播出调整，换个内容看看吧！ x2
+OK 已更新 50 频道(取到 50 / 存活 3)，commit 1117e799be 错误: http:URLError x9, body:403/节目播出调整，换个内容看看吧！ x2

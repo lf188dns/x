@@ -1,1 +1,1 @@
-OK 已更新 51 台 / 149 条地址（token 47），抽样可播：线路1 3/6，节点线路(源2/源3) 6/10，commit 57fd6c57dc 错误: http:URLError x28, body:403/节目播出调整，换个内容看看吧！ x3
+OK 已更新 51 台 / 152 条地址（token 50），抽样可播：线路1 4/6，节点线路(源2/源3) 8/10，commit b45ea63c13 错误: http:URLError x15

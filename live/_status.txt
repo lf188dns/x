@@ -1,1 +1,1 @@
-SKIP 词表台缺失 51 个（CCTV1综合、CCTV2财经、CCTV3综艺、CCTV4中文国际、CCTV5体育），不覆盖 错误: http:URLError x14, body:403/节目播出调整，换个内容看看吧！ x1
+SKIP 本轮(1798748910)已被更晚的实例顶掉，不写产物 错误: http:URLError x36, body:403/节目播出调整，换个内容看看吧！ x2
